@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arvin Tumangan Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Arvin Tumangan</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Arvin Tumangan</h2>
+      <p>I create meaningful digital experiences and scalable web applications.</p>
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+
+    <div class="hero-img">
+      <img src="assets/profile.jpg" alt="Profile">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      As a full-stack developer, my area of expertise is creating scalable, high-performance web apps.
+    </p>
+    <p>
+      Clean code, excellent design, and an excellent user experience are my main priorities.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+      <span>JavaScript</span>
+      <div class="bar"><div class="fill" style="width:95%"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>React</span>
+      <div class="bar"><div class="fill" style="width:85%"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>Next.js</span>
+      <div class="bar"><div class="fill" style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>Node.js</span>
+      <div class="bar"><div class="fill" style="width:75%"></div></div>
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="project-grid">
+
+  <div class="card">
+    <h3>Student Task Tracker</h3>
+    <p>
+      A productivity web app that helps students manage deadlines and daily tasks with a clean UI.
+    </p>
+    <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+    <a href="#">Live Demo</a>
+  </div>
+
+  <div class="card">
+    <h3>Personal Blog Platform</h3>
+    <p>
+      A blog system where users can read and publish posts with a simple and responsive layout.
+    </p>
+    <p><strong>Tech:</strong> JavaScript, Markdown</p>
+    <a href="#">Live Demo</a>
+  </div>
+
+  <div class="card">
+    <h3>Weather Dashboard</h3>
+    <p>
+      Displays real-time weather data using an API with search functionality for any city.
+    </p>
+    <p><strong>Tech:</strong> JavaScript, API, CSS</p>
+    <a href="#">Live Demo</a>
+  </div>
+
+</div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="status"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
